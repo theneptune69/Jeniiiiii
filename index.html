@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Año Nuevo, Jennifer</title>
+  <meta name="description" content="Una pequeña sorpresa de Año Nuevo y amistad para Jennifer." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Página 0: Portada -->
+    <section class="page active" id="page-0" aria-label="Bienvenida">
+      <div class="card center">
+        <p class="eyebrow">Edición Especial &middot; Año Nuevo 2027</p>
+        <h1>Feliz Año Nuevo,<br /><em>Jennifer</em></h1>
+        <p class="lead">
+          Aunque haya miles de kilómetros entre nosotros, hoy quería regalarte un rincón tranquilo
+          hecho solo para ti. Un pequeño recordatorio de cuánto valoro nuestra amistad y de que,
+          pase lo que pase, un día nos vamos a encontrar en persona.
+        </p>
+        <div class="actions">
+          <button type="button" class="btn primary" id="btn-start">Abrir tu sorpresa</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Página 1: Carta de amistad -->
+    <section class="page" id="page-1" aria-label="Carta para Jennifer">
+      <div class="card">
+        <p class="eyebrow center">Para mi mejor amiga en México</p>
+        <h2 class="center">Gracias por existir, Jenny</h2>
+        <div class="letter">
+          <p>
+            No importa la diferencia de horario ni el mapa que nos separe: hablar contigo siempre se siente
+            como casa. Gracias por cada risa inesperada, por escucharme incluso en los días pesados y por
+            ser esa amistad real que no necesita excusas para quedarse.
+          </p>
+          <p>
+            Para este 2027 te deseo mañanas tranquilas, abrazos sinceros, sueños que se cumplan sin pedir
+            permiso y toda la paz que mereces. Y guárdame un café (o unos buenos tacos), porque tengo
+            pendiente conocerte en persona y celebrar la vida como se debe.
+          </p>
+          <p class="sig">&mdash; Tu amigo, siempre a un mensaje de distancia.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn primary" id="btn-to-q">Seguir</button>
+          <button type="button" class="btn ghost" data-go="0">Volver</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Página 2: Preguntas emotivas y divertidas -->
+    <section class="page" id="page-2" aria-label="Preguntas para ti">
+      <div class="card">
+        <p class="eyebrow center">Juego rápido</p>
+        <h2 class="center">Unas preguntas para ti</h2>
+        <p class="sub center">Responde con el corazón (y un poco de risa).</p>
+
+        <div id="quiz-container" class="quiz-box"></div>
+        <div id="quiz-summary" class="summary-box" hidden></div>
+
+        <div class="actions">
+          <button type="button" class="btn primary" id="btn-to-promise" hidden>Ir a nuestra promesa</button>
+          <button type="button" class="btn ghost" id="btn-retry-quiz" hidden>Responder de nuevo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Página 3: Pregunta especial (Botón Sí / No juguetón) -->
+    <section class="page" id="page-3" aria-label="Nuestra promesa">
+      <div class="card center">
+        <p class="eyebrow">Promesa 2027</p>
+        <h2>¿Me prometes que algún día nos veremos en persona?</h2>
+        <p id="tease-msg" class="tease-msg" hidden></p>
+        <div class="promise-btns">
+          <button type="button" class="btn primary" id="btn-yes">¡Sí, lo prometo!</button>
+          <button type="button" class="btn ghost" id="btn-no">No sé...</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Página 4: Final con música -->
+    <section class="page" id="page-4" aria-label="Final">
+      <div class="card center">
+        <p class="eyebrow">Nos vemos pronto</p>
+        <h2>¡Feliz Año Nuevo, Jennifer!</h2>
+        <p class="lead">
+          Que este año te abrace bonito, te sorprenda con cosas buenas y nos acerque un poquito más
+          al día en que por fin podamos reírnos frente a frente.
+        </p>
+
+        <div class="player-box">
+          <p class="track-label">Una canción para acompañar este deseo</p>
+          <button type="button" class="btn primary" id="btn-play">Reproducir canción</button>
+          <p id="audio-status" class="sub small">Listo para escuchar</p>
+          <audio id="bg-song" src="./new-year-song.mp3" preload="metadata"></audio>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn ghost" id="btn-replay">Volver al inicio</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
